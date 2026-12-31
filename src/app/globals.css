@@ -162,7 +162,8 @@ h2 { font-size: clamp(38px, 4vw, 58px); line-height: 1.15; letter-spacing: -.065
 }
 article:nth-child(2) .preview { background: #e3dff3; }
 article:nth-child(3) .preview { background: #f7decb; }
-article:nth-child(4) .preview { background: #e8dff2; }
+article:nth-child(4) .preview { background: #d5eee4; }
+article:nth-child(4) .preview img { box-shadow: none; }
 .preview img {
   position: absolute;
   top: 10%;

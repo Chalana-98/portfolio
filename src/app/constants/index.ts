@@ -32,12 +32,12 @@ export const projects = [
     action: "View research code",
   },
   {
-    title: "Sri Go",
-    description: "A mobile travel guide that helps visitors explore Sri Lanka, find nearby places of interest and locate their next stop on a map.",
-    tech: ["Flutter", "Dart", "Firebase", "Google Maps"],
-    image: "/sri-go.webp",
-    alt: "Sri Go sign-in, travel guide and map screens",
-    url: `${github}/Sri_Go`,
+    title: "Tiny Care",
+    description: "I built an offline companion to Sri Lanka’s child health record. Parents can track each child’s growth, vaccinations, nutrition and clinic visits in English, Sinhala or Tamil. Records stay encrypted on the device.",
+    tech: ["Flutter", "Dart", "Android", "iOS"],
+    image: "/tiny-care.webp",
+    alt: "Tiny Care’s weight chart, child health dashboard and vaccination history",
+    url: `${github}/Tiny_Care`,
     action: "View source",
   },
 ];
