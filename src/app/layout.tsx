@@ -1,10 +1,11 @@
+import '@fontsource-variable/manrope'
 import './globals.css'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Chalana Shehara | Associate Software Engineer & AI Workflows',
+  title: 'Chalana Shehara | Full-Stack Software Engineer, AI & ML',
   description:
-    'Portfolio of Chalana Shehara – Associate Software Engineer specializing in enterprise .NET Core, Azure Synapse data pipelines, agentic AI, and full-stack solutions.',
+    'Explore Chalana Shehara’s work in web and mobile development, AI and machine learning, from Construction Tracker and HireLens AI to Sinhala song classification and Sri Go.',
 }
 
 export default function RootLayout({
@@ -13,8 +14,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="dark scroll-smooth" suppressHydrationWarning>
-      <body className="bg-[#06070d] text-slate-100 antialiased selection:bg-purple-600 selection:text-white font-sans">
+    <html lang="en">
+      <body>
         {children}
       </body>
     </html>

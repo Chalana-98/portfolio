@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" font-family="Arial, sans-serif">
+  <rect width="1280" height="800" fill="#221d20"/>
+  <g transform="translate(0 224)" fill="none" stroke="#ff8a55" stroke-width="15" stroke-linecap="round">
+    <path d="M96 -8V8 M124 -28V28 M152 -15V15 M180 -50V50 M208 -92V92 M236 -52V52 M264 -28V28 M292 -62V62 M320 -110V110 M348 -72V72 M376 -42V42 M404 -22V22 M432 -55V55 M460 -25V25 M488 -12V12 M516 -30V30 M544 -72V72 M572 -120V120 M600 -60V60 M628 -38V38 M656 -76V76 M684 -98V98 M712 -58V58 M740 -28V28 M768 -44V44 M796 -18V18 M824 -10V10 M852 -24V24 M880 -52V52 M908 -92V92 M936 -64V64 M964 -110V110 M992 -47V47 M1020 -23V23 M1048 -53V53 M1076 -16V16 M1104 -36V36 M1132 -19V19 M1160 -6V6"/>
+  </g>
+  <g fill="#fff8ec" text-anchor="middle">
+    <text x="640" y="490" font-size="82" font-weight="bold" letter-spacing="-3">Sinhala Song Classifier</text>
+    <text x="640" y="610" font-size="38" fill="#ffc39d">Lyrics → TF-IDF → Random forest → Metaphor labels</text>
+  </g>
+</svg>
