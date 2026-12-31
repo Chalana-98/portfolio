@@ -2,7 +2,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
-First, run the development server:
+Use Node.js 26.x (run `nvm use` if you use nvm), then start the development server:
 
 ```bash
 npm run dev
