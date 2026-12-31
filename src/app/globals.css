@@ -175,6 +175,8 @@ article:nth-child(4) .preview img { box-shadow: none; }
 }
 .destination { display: block; margin-top: 12px; text-decoration: underline; text-underline-offset: 4px; }
 .skills-title { font-size: 20px; margin-top: 32px; }
+#about li { display: inline-flex; align-items: center; gap: 7px; }
+#about li svg { font-size: 17px; flex-shrink: 0; }
 .project:hover img { transform: translateY(-3%); }
 h3 { margin: 22px 0 10px; letter-spacing: -.045em; font-size: clamp(24px, 2.2vw, 32px); }
 article p { font-size: 16px; }

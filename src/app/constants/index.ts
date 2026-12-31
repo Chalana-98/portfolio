@@ -15,7 +15,7 @@ export const projects = [
   },
   {
     title: "HireLens AI",
-    description: "Recruiters can search résumés by meaning rather than exact keywords, compare candidate matches and prepare interview questions.",
+    description: "Recruiters can search resumes by meaning rather than exact keywords, compare candidate matches and prepare interview questions.",
     tech: ["Next.js", ".NET 8", "OpenAI", "Vector search"],
     image: "/hirelens.webp",
     alt: "HireLens AI recruitment site showing matching and candidate analysis features",

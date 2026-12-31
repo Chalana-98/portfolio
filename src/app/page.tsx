@@ -1,7 +1,9 @@
 import Image from "next/image";
 import {
-  FiArrowDown, FiArrowUp, FiArrowUpRight, FiGithub, FiLinkedin, FiMapPin,
+  FiArrowDown, FiArrowUp, FiArrowUpRight, FiCpu, FiGithub, FiLinkedin, FiMapPin,
 } from "react-icons/fi";
+import { SiGithubactions, SiKubernetes } from "react-icons/si";
+import { VscAzure } from "react-icons/vsc";
 import { email, github, linkedin, projects, resume } from "./constants";
 
 function Portrait() {
@@ -32,7 +34,7 @@ export default function Home() {
         <nav aria-label="Main">
           <a href="#work">Work</a>
           <a href="#about">About</a>
-          <a href={resume}>Résumé <FiArrowUpRight aria-hidden /></a>
+          <a href={resume}>Resume <FiArrowUpRight aria-hidden /></a>
         </nav>
         <a className="button" href="#contact">Let’s talk <FiArrowUpRight aria-hidden /></a>
       </header>
@@ -41,7 +43,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Software Engineer · AI &amp; ML</p>
             <h1 id="name">Chalana<br />Shehara<span>.</span></h1>
-            <p className="intro">I build web apps and use AI and machine learning to help teams search documents, classify text and automate repetitive work.</p>
+            <p className="intro">I build web apps and AI agents that help teams search documents, classify text and automate repetitive work. I use Azure and Kubernetes to run applications in the cloud.</p>
             <div className="actions">
               <a className="button" href="#work">View my work <FiArrowDown aria-hidden /></a>
               <a className="social" href={github} aria-label="GitHub"><FiGithub /></a>
@@ -78,14 +80,25 @@ export default function Home() {
             <h2>About me<span>.</span></h2>
             <h3 className="skills-title">AI &amp; machine learning</h3>
             <ul aria-label="AI and machine learning skills">
+              <li><FiCpu aria-hidden /> Agentic AI</li>
+              <li>Microsoft Agent Framework</li>
+              <li>LangChain</li>
               <li>Natural language processing</li><li>Semantic search</li>
-              <li>Text classification</li><li>LangChain</li>
+              <li>Text classification</li>
+            </ul>
+            <h3 className="skills-title">Cloud &amp; DevOps</h3>
+            <ul aria-label="Cloud and DevOps skills">
+              <li><VscAzure color="#0078d4" aria-hidden /> Microsoft Azure</li>
+              <li><SiKubernetes color="#326ce5" aria-hidden /> Kubernetes</li>
+              <li><SiGithubactions color="#2088ff" aria-hidden /> GitHub Actions</li>
+              <li>CI/CD</li>
+              <li>Azure Synapse</li>
             </ul>
           </div>
           <div>
             <p>I’m a Software Engineer at Expernetic in Sri Lanka. I’ve been building software for 5 years, including 2+ years of professional experience working with React, .NET APIs and cloud deployments.</p>
             <p>I also build Azure Synapse pipelines to keep business data in sync and develop AI workflows with LangChain and Microsoft Agent Framework.</p>
-            <a href={resume}>View résumé <FiArrowUpRight aria-hidden /></a>
+            <a href={resume}>View Resume <FiArrowUpRight aria-hidden /></a>
           </div>
         </section>
         <section id="contact">
